@@ -14,11 +14,11 @@ x install circleci-cli
 
 ## 代码洞察
 
-合计: **104,380** 行代码（覆盖前 5 种语言、共 **658** 个文件）。
+合计: **104,839** 行代码（覆盖前 5 种语言、共 **659** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 101,452 | 25,161 | 16,602 | 565 |
+| Go | 101,911 | 25,214 | 16,651 | 566 |
 | Css | 1,008 | 162 | 197 | 1 |
 | Yaml | 685 | 253 | 56 | 19 |
 | Html | 572 | 0 | 31 | 14 |
@@ -42,44 +42,44 @@ x install circleci-cli
 
 ## 发布
 
-- **最新版本**: `v1.20.0` (2026-11-26)
-- **最近提交**: 2026-12-01
+- **最新版本**: `v1.21.0` (2026-12-02)
+- **最近提交**: 2026-12-02
 - **Release 含资产**: 11 个
 
 ## 流行度
 
-- **Star**: 462 · **Fork**: 264 · **开放 issue**: 371 · **贡献者**: 53
+- **Star**: 462 · **Fork**: 264 · **开放 issue**: 372 · **贡献者**: 54
 
 ## 累计统计
 
-- **发布数**: 939 · **已合并 PR**: 1352 · **开放 PR**: 31 · **已关闭 issue**: 350 · **开放 issue**: 21 · **提交数**: 1539
+- **发布数**: 940 · **已合并 PR**: 1355 · **开放 PR**: 32 · **已关闭 issue**: 351 · **开放 issue**: 21 · **提交数**: 1545
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 7 | 54 | 15 | 3 | 3 | 46 |
-| last60d | 2026-10-02 | 26 | 115 | 24 | 5 | 5 | 103 |
-| 90d | 2026-09-02 | 81 | 182 | 27 | 6 | 6 | 178 |
-| last180d | 2026-06-04 | 100 | 536 | 31 | 11 | 9 | 601 |
-| 360d | 2025-12-06 | 100 | 704 | 31 | 17 | 11 | 859 |
-| last720d | 2024-12-11 | 100 | 737 | 31 | 48 | 13 | 1538 |
+| 30d | 2026-11-02 | 8 | 57 | 15 | 3 | 3 | 49 |
+| last60d | 2026-10-03 | 24 | 118 | 25 | 6 | 5 | 106 |
+| 90d | 2026-09-03 | 79 | 182 | 28 | 7 | 6 | 181 |
+| last180d | 2026-06-05 | 100 | 538 | 32 | 12 | 9 | 604 |
+| 360d | 2025-12-07 | 100 | 707 | 32 | 18 | 11 | 862 |
+| last720d | 2024-12-12 | 100 | 740 | 32 | 49 | 13 | 1544 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [circleci-cli_1.20.0_checksums.txt](https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.20.0/circleci-cli_1.20.0_checksums.txt) | 1022 B | `other` |
-| [circleci-cli_1.20.0_darwin_amd64.tar.gz](https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.20.0/circleci-cli_1.20.0_darwin_amd64.tar.gz) | 16.0 MiB | `native/darwin/x64` |
-| [circleci-cli_1.20.0_darwin_arm64.tar.gz](https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.20.0/circleci-cli_1.20.0_darwin_arm64.tar.gz) | 14.5 MiB | `native/darwin/arm64` |
-| [circleci-cli_1.20.0_linux_amd64.tar.gz](https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.20.0/circleci-cli_1.20.0_linux_amd64.tar.gz) | 15.4 MiB | `native/linux/x64` |
-| [circleci-cli_1.20.0_linux_arm64.tar.gz](https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.20.0/circleci-cli_1.20.0_linux_arm64.tar.gz) | 13.9 MiB | `native/linux/arm64` |
-| [circleci-cli_1.20.0_windows_amd64.zip](https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.20.0/circleci-cli_1.20.0_windows_amd64.zip) | 15.7 MiB | `native/win/x64` |
-| [circleci-cli_1.20.0_windows_arm64.zip](https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.20.0/circleci-cli_1.20.0_windows_arm64.zip) | 14.0 MiB | `native/win/arm64` |
-| [circleci_1.20.0_linux_amd64.deb](https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.20.0/circleci_1.20.0_linux_amd64.deb) | 15.4 MiB | `native/linux/x64` |
-| [circleci_1.20.0_linux_amd64.rpm](https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.20.0/circleci_1.20.0_linux_amd64.rpm) | 15.4 MiB | `native/linux/x64` |
-| [circleci_1.20.0_linux_arm64.deb](https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.20.0/circleci_1.20.0_linux_arm64.deb) | 13.9 MiB | `native/linux/arm64` |
-| [circleci_1.20.0_linux_arm64.rpm](https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.20.0/circleci_1.20.0_linux_arm64.rpm) | 13.9 MiB | `native/linux/arm64` |
+| [circleci-cli_1.21.0_checksums.txt](https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.21.0/circleci-cli_1.21.0_checksums.txt) | 1022 B | `other` |
+| [circleci-cli_1.21.0_darwin_amd64.tar.gz](https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.21.0/circleci-cli_1.21.0_darwin_amd64.tar.gz) | 16.1 MiB | `native/darwin/x64` |
+| [circleci-cli_1.21.0_darwin_arm64.tar.gz](https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.21.0/circleci-cli_1.21.0_darwin_arm64.tar.gz) | 14.6 MiB | `native/darwin/arm64` |
+| [circleci-cli_1.21.0_linux_amd64.tar.gz](https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.21.0/circleci-cli_1.21.0_linux_amd64.tar.gz) | 15.4 MiB | `native/linux/x64` |
+| [circleci-cli_1.21.0_linux_arm64.tar.gz](https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.21.0/circleci-cli_1.21.0_linux_arm64.tar.gz) | 13.9 MiB | `native/linux/arm64` |
+| [circleci-cli_1.21.0_windows_amd64.zip](https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.21.0/circleci-cli_1.21.0_windows_amd64.zip) | 15.7 MiB | `native/win/x64` |
+| [circleci-cli_1.21.0_windows_arm64.zip](https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.21.0/circleci-cli_1.21.0_windows_arm64.zip) | 14.0 MiB | `native/win/arm64` |
+| [circleci_1.21.0_linux_amd64.deb](https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.21.0/circleci_1.21.0_linux_amd64.deb) | 15.4 MiB | `native/linux/x64` |
+| [circleci_1.21.0_linux_amd64.rpm](https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.21.0/circleci_1.21.0_linux_amd64.rpm) | 15.4 MiB | `native/linux/x64` |
+| [circleci_1.21.0_linux_arm64.deb](https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.21.0/circleci_1.21.0_linux_arm64.deb) | 13.9 MiB | `native/linux/arm64` |
+| [circleci_1.21.0_linux_arm64.rpm](https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.21.0/circleci_1.21.0_linux_arm64.rpm) | 13.9 MiB | `native/linux/arm64` |
 
 ## 改进这些数据
 
@@ -90,4 +90,4 @@ circleci-cli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/inst
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261201.yml` · 2026-12-01T17:42:54Z._
+_数据快照: `data/card/261202.yml` · 2026-12-02T21:57:00Z._
