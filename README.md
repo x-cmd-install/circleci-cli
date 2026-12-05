@@ -14,15 +14,15 @@ x install circleci-cli
 
 ## Code insight
 
-Total: **106,066** lines of code across **663** files in the top 5 languages.
+Total: **106,245** lines of code across **663** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 103,131 | 25,376 | 16,781 | 570 |
+| Go | 103,309 | 25,405 | 16,820 | 570 |
 | Css | 1,008 | 162 | 197 | 1 |
 | Yaml | 685 | 253 | 56 | 19 |
 | Html | 572 | 0 | 31 | 14 |
-| Json | 380 | 0 | 1 | 59 |
+| Json | 381 | 0 | 1 | 59 |
 
 ## OpenSSF Scorecard
 
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.22.0` (2026-12-03)
-- **Last commit**: 2026-12-03
+- **Last commit**: 2026-12-04
 - **Assets in release**: 11
 
 ## Popularity
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 941 · **Merged PRs**: 1359 · **Open PRs**: 32 · **Closed issues**: 351 · **Open issues**: 21 · **Commits**: 1557
+- **Releases**: 941 · **Merged PRs**: 1361 · **Open PRs**: 31 · **Closed issues**: 351 · **Open issues**: 21 · **Commits**: 1561
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 9 | 57 | 14 | 3 | 2 | 0 |
-| last60d | 2026-10-05 | 25 | 118 | 25 | 6 | 5 | 0 |
-| 90d | 2026-09-05 | 74 | 185 | 28 | 7 | 6 | 0 |
-| last180d | 2026-06-07 | 100 | 540 | 32 | 12 | 9 | 0 |
-| 360d | 2025-12-09 | 100 | 710 | 32 | 18 | 11 | 0 |
-| last720d | 2024-12-14 | 100 | 744 | 32 | 49 | 13 | 1556 |
+| 30d | 2026-11-05 | 8 | 56 | 12 | 3 | 2 | 59 |
+| last60d | 2026-10-06 | 23 | 111 | 24 | 6 | 5 | 116 |
+| 90d | 2026-09-06 | 74 | 187 | 27 | 7 | 6 | 191 |
+| last180d | 2026-06-08 | 100 | 531 | 31 | 12 | 9 | 614 |
+| 360d | 2025-12-10 | 100 | 711 | 31 | 18 | 11 | 872 |
+| last720d | 2024-12-15 | 100 | 746 | 31 | 49 | 13 | 1560 |
 
 ## Release assets
 
@@ -90,4 +90,4 @@ Install metadata for circleci-cli lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T01:25:16Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T08:29:22Z._
