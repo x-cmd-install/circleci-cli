@@ -2,8 +2,8 @@
   srcname: circleci-cli-bin
   binname: circleci-cli-bin
   visiblename: circleci-cli-bin
-  version: 1.18.0
-  origversion: 1.18.0-1
+  version: 1.22.0
+  origversion: 1.22.0-1
   status: newest
   summary: CircleCI's new command-line application.
   maintainers:
@@ -13,14 +13,14 @@
 - repo: chocolatey
   binname: circleci-cli
   visiblename: CircleCI CLI
-  version: 1.18.0
+  version: 1.20.0
   origversion: null
-  status: newest
+  status: outdated
   summary: CircleCI command line tool
 - repo: homebrew
   srcname: circleci
   visiblename: circleci
-  version: 1.18.0
+  version: 1.22.0
   origversion: null
   status: newest
   summary: Official command-line tool for CircleCI
@@ -86,12 +86,23 @@
     - fallback-mnt-nix@repology
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: circleci-cli
+  visiblename: circleci-cli
+  version: 1.18.0
+  origversion: null
+  status: outdated
+  summary: Command to enable you to reproduce the CircleCI environment locally and run jobs as if they were running on the hosted CircleCI application.
+  maintainers:
+    - stig@circleci.com
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: circleci-cli
   visiblename: circleci-cli
   version: 1.18.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Command to enable you to reproduce the CircleCI environment locally and run jobs as if they were running on the hosted CircleCI application.
   maintainers:
     - stig@circleci.com
@@ -101,7 +112,7 @@
   subrepo: main
   binname: circleci-cli
   visiblename: circleci-cli
-  version: 1.18.0
+  version: 1.22.0
   origversion: null
   status: newest
   licenses:
