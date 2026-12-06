@@ -58,12 +58,12 @@ x install circleci-cli
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 8 | 56 | 12 | 3 | 2 | 59 |
-| last60d | 2026-10-06 | 23 | 111 | 24 | 6 | 5 | 116 |
-| 90d | 2026-09-06 | 74 | 187 | 27 | 7 | 6 | 191 |
-| last180d | 2026-06-08 | 100 | 531 | 31 | 12 | 9 | 614 |
-| 360d | 2025-12-10 | 100 | 711 | 31 | 18 | 11 | 872 |
-| last720d | 2024-12-15 | 100 | 746 | 31 | 49 | 13 | 1560 |
+| 30d | 2026-11-06 | 8 | 53 | 12 | 3 | 2 | 0 |
+| last60d | 2026-10-07 | 20 | 105 | 24 | 6 | 5 | 0 |
+| 90d | 2026-09-07 | 74 | 186 | 27 | 7 | 6 | 0 |
+| last180d | 2026-06-09 | 100 | 522 | 31 | 12 | 9 | 0 |
+| 360d | 2025-12-11 | 100 | 711 | 31 | 18 | 11 | 0 |
+| last720d | 2024-12-16 | 100 | 746 | 31 | 49 | 13 | 1560 |
 
 ## Release 资产
 
@@ -81,6 +81,16 @@ x install circleci-cli
 | [circleci_1.22.0_linux_arm64.deb](https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.22.0/circleci_1.22.0_linux_arm64.deb) | 13.9 MiB | `native/linux/arm64` |
 | [circleci_1.22.0_linux_arm64.rpm](https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.22.0/circleci_1.22.0_linux_arm64.rpm) | 13.9 MiB | `native/linux/arm64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/circleci-cli) 上共有 **13** 个发行版报告此项目。**3** 个 ✅ 已是最新上游版本，**9** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `1.22.0` | ✅ latest |
+| Nix unstable | `1.18.0` | ⚠️ outdated |
+| Void | `1.0.47876` | ⚠️ outdated |
+
 ## 改进这些数据
 
 circleci-cli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `circleci-cli` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -90,4 +100,4 @@ circleci-cli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/inst
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261205.yml` · 2026-12-05T08:29:23Z._
+_数据快照: `data/card/261206.yml` · 2026-12-06T08:04:49Z._

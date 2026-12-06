@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 8 | 56 | 12 | 3 | 2 | 59 |
-| last60d | 2026-10-06 | 23 | 111 | 24 | 6 | 5 | 116 |
-| 90d | 2026-09-06 | 74 | 187 | 27 | 7 | 6 | 191 |
-| last180d | 2026-06-08 | 100 | 531 | 31 | 12 | 9 | 614 |
-| 360d | 2025-12-10 | 100 | 711 | 31 | 18 | 11 | 872 |
-| last720d | 2024-12-15 | 100 | 746 | 31 | 49 | 13 | 1560 |
+| 30d | 2026-11-06 | 8 | 53 | 12 | 3 | 2 | 0 |
+| last60d | 2026-10-07 | 20 | 105 | 24 | 6 | 5 | 0 |
+| 90d | 2026-09-07 | 74 | 186 | 27 | 7 | 6 | 0 |
+| last180d | 2026-06-09 | 100 | 522 | 31 | 12 | 9 | 0 |
+| 360d | 2025-12-11 | 100 | 711 | 31 | 18 | 11 | 0 |
+| last720d | 2024-12-16 | 100 | 746 | 31 | 49 | 13 | 1560 |
 
 ## Release assets
 
@@ -81,6 +81,16 @@ Lowest-scoring checks:
 | [circleci_1.22.0_linux_arm64.deb](https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.22.0/circleci_1.22.0_linux_arm64.deb) | 13.9 MiB | `native/linux/arm64` |
 | [circleci_1.22.0_linux_arm64.rpm](https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.22.0/circleci_1.22.0_linux_arm64.rpm) | 13.9 MiB | `native/linux/arm64` |
 
+## Distribution status
+
+Reported by **13** distros on [repology.org](https://repology.org/project/circleci-cli). **3** are ✅ on the latest upstream release, **9** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `1.22.0` | ✅ latest |
+| Nix unstable | `1.18.0` | ⚠️ outdated |
+| Void | `1.0.47876` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for circleci-cli lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `circleci-cli` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -90,4 +100,4 @@ Install metadata for circleci-cli lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:29:22Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:04:48Z._
