@@ -14,11 +14,11 @@ x install circleci-cli
 
 ## Code insight
 
-Total: **106,245** lines of code across **663** files in the top 5 languages.
+Total: **106,389** lines of code across **663** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 103,309 | 25,405 | 16,820 | 570 |
+| Go | 103,453 | 25,410 | 16,834 | 570 |
 | Css | 1,008 | 162 | 197 | 1 |
 | Yaml | 685 | 253 | 56 | 19 |
 | Html | 572 | 0 | 31 | 14 |
@@ -30,9 +30,9 @@ Overall score: **6.3 / 10**
 
 Lowest-scoring checks:
 
-- **Packaging** (-1/10) — packaging workflow not detected
 - **Token-Permissions** (-1/10) — No tokens found
 - **Dangerous-Workflow** (-1/10) — no workflows found
+- **Packaging** (-1/10) — packaging workflow not detected
 
 ## Source
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.22.0` (2026-12-03)
-- **Last commit**: 2026-12-04
+- **Last commit**: 2026-12-07
 - **Assets in release**: 11
 
 ## Popularity
 
-- **Stars**: 462 · **Forks**: 264 · **Open issues**: 372 · **Contributors**: 54
+- **Stars**: 463 · **Forks**: 264 · **Open issues**: 372 · **Contributors**: 54
 
 ## Totals (cumulative)
 
-- **Releases**: 941 · **Merged PRs**: 1361 · **Open PRs**: 31 · **Closed issues**: 351 · **Open issues**: 21 · **Commits**: 1561
+- **Releases**: 941 · **Merged PRs**: 1362 · **Open PRs**: 29 · **Closed issues**: 351 · **Open issues**: 21 · **Commits**: 1563
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 8 | 53 | 12 | 3 | 2 | 0 |
-| last60d | 2026-10-07 | 20 | 105 | 24 | 6 | 5 | 0 |
-| 90d | 2026-09-07 | 74 | 186 | 27 | 7 | 6 | 0 |
-| last180d | 2026-06-09 | 100 | 522 | 31 | 12 | 9 | 0 |
-| 360d | 2025-12-11 | 100 | 711 | 31 | 18 | 11 | 0 |
-| last720d | 2024-12-16 | 100 | 746 | 31 | 49 | 13 | 1560 |
+| 30d | 2026-11-08 | 8 | 53 | 12 | 3 | 2 | 49 |
+| last60d | 2026-10-09 | 18 | 103 | 22 | 5 | 4 | 103 |
+| 90d | 2026-09-09 | 73 | 179 | 25 | 7 | 6 | 181 |
+| last180d | 2026-06-11 | 100 | 498 | 29 | 12 | 9 | 569 |
+| 360d | 2025-12-13 | 100 | 712 | 29 | 18 | 11 | 873 |
+| last720d | 2024-12-18 | 100 | 747 | 29 | 49 | 13 | 1562 |
 
 ## Release assets
 
@@ -81,16 +81,6 @@ Lowest-scoring checks:
 | [circleci_1.22.0_linux_arm64.deb](https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.22.0/circleci_1.22.0_linux_arm64.deb) | 13.9 MiB | `native/linux/arm64` |
 | [circleci_1.22.0_linux_arm64.rpm](https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.22.0/circleci_1.22.0_linux_arm64.rpm) | 13.9 MiB | `native/linux/arm64` |
 
-## Distribution status
-
-Reported by **13** distros on [repology.org](https://repology.org/project/circleci-cli). **3** are ✅ on the latest upstream release, **9** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `1.22.0` | ✅ latest |
-| Nix unstable | `1.18.0` | ⚠️ outdated |
-| Void | `1.0.47876` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for circleci-cli lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `circleci-cli` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -100,4 +90,4 @@ Install metadata for circleci-cli lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:04:48Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:15:54Z._

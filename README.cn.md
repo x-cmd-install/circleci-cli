@@ -14,11 +14,11 @@ x install circleci-cli
 
 ## 代码洞察
 
-合计: **106,245** 行代码（覆盖前 5 种语言、共 **663** 个文件）。
+合计: **106,389** 行代码（覆盖前 5 种语言、共 **663** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 103,309 | 25,405 | 16,820 | 570 |
+| Go | 103,453 | 25,410 | 16,834 | 570 |
 | Css | 1,008 | 162 | 197 | 1 |
 | Yaml | 685 | 253 | 56 | 19 |
 | Html | 572 | 0 | 31 | 14 |
@@ -30,9 +30,9 @@ x install circleci-cli
 
 评分最低的几项:
 
-- **Packaging** (-1/10) — packaging workflow not detected
 - **Token-Permissions** (-1/10) — No tokens found
 - **Dangerous-Workflow** (-1/10) — no workflows found
+- **Packaging** (-1/10) — packaging workflow not detected
 
 ## 源代码
 
@@ -43,27 +43,27 @@ x install circleci-cli
 ## 发布
 
 - **最新版本**: `v1.22.0` (2026-12-03)
-- **最近提交**: 2026-12-04
+- **最近提交**: 2026-12-07
 - **Release 含资产**: 11 个
 
 ## 流行度
 
-- **Star**: 462 · **Fork**: 264 · **开放 issue**: 372 · **贡献者**: 54
+- **Star**: 463 · **Fork**: 264 · **开放 issue**: 372 · **贡献者**: 54
 
 ## 累计统计
 
-- **发布数**: 941 · **已合并 PR**: 1361 · **开放 PR**: 31 · **已关闭 issue**: 351 · **开放 issue**: 21 · **提交数**: 1561
+- **发布数**: 941 · **已合并 PR**: 1362 · **开放 PR**: 29 · **已关闭 issue**: 351 · **开放 issue**: 21 · **提交数**: 1563
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 8 | 53 | 12 | 3 | 2 | 0 |
-| last60d | 2026-10-07 | 20 | 105 | 24 | 6 | 5 | 0 |
-| 90d | 2026-09-07 | 74 | 186 | 27 | 7 | 6 | 0 |
-| last180d | 2026-06-09 | 100 | 522 | 31 | 12 | 9 | 0 |
-| 360d | 2025-12-11 | 100 | 711 | 31 | 18 | 11 | 0 |
-| last720d | 2024-12-16 | 100 | 746 | 31 | 49 | 13 | 1560 |
+| 30d | 2026-11-08 | 8 | 53 | 12 | 3 | 2 | 49 |
+| last60d | 2026-10-09 | 18 | 103 | 22 | 5 | 4 | 103 |
+| 90d | 2026-09-09 | 73 | 179 | 25 | 7 | 6 | 181 |
+| last180d | 2026-06-11 | 100 | 498 | 29 | 12 | 9 | 569 |
+| 360d | 2025-12-13 | 100 | 712 | 29 | 18 | 11 | 873 |
+| last720d | 2024-12-18 | 100 | 747 | 29 | 49 | 13 | 1562 |
 
 ## Release 资产
 
@@ -81,16 +81,6 @@ x install circleci-cli
 | [circleci_1.22.0_linux_arm64.deb](https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.22.0/circleci_1.22.0_linux_arm64.deb) | 13.9 MiB | `native/linux/arm64` |
 | [circleci_1.22.0_linux_arm64.rpm](https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.22.0/circleci_1.22.0_linux_arm64.rpm) | 13.9 MiB | `native/linux/arm64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/circleci-cli) 上共有 **13** 个发行版报告此项目。**3** 个 ✅ 已是最新上游版本，**9** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Homebrew | `1.22.0` | ✅ latest |
-| Nix unstable | `1.18.0` | ⚠️ outdated |
-| Void | `1.0.47876` | ⚠️ outdated |
-
 ## 改进这些数据
 
 circleci-cli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `circleci-cli` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -100,4 +90,4 @@ circleci-cli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/inst
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261206.yml` · 2026-12-06T08:04:49Z._
+_数据快照: `data/card/261208.yml` · 2026-12-08T11:15:55Z._
