@@ -14,15 +14,15 @@ x install circleci-cli
 
 ## Code insight
 
-Total: **106,755** lines of code across **665** files in the top 5 languages.
+Total: **107,130** lines of code across **666** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 103,819 | 25,471 | 16,893 | 572 |
+| Go | 104,182 | 25,493 | 16,958 | 572 |
 | Css | 1,008 | 162 | 197 | 1 |
 | Yaml | 685 | 253 | 56 | 19 |
 | Html | 572 | 0 | 31 | 14 |
-| Json | 381 | 0 | 1 | 59 |
+| Json | 393 | 0 | 1 | 60 |
 
 ## OpenSSF Scorecard
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.23.0` (2026-12-08)
-- **Last commit**: 2026-12-09
+- **Last commit**: 2026-12-10
 - **Assets in release**: 11
 
 ## Popularity
 
-- **Stars**: 463 · **Forks**: 266 · **Open issues**: 372 · **Contributors**: 54
+- **Stars**: 463 · **Forks**: 267 · **Open issues**: 372 · **Contributors**: 54
 
 ## Totals (cumulative)
 
-- **Releases**: 942 · **Merged PRs**: 1366 · **Open PRs**: 29 · **Closed issues**: 352 · **Open issues**: 20 · **Commits**: 1573
+- **Releases**: 942 · **Merged PRs**: 1367 · **Open PRs**: 31 · **Closed issues**: 352 · **Open issues**: 20 · **Commits**: 1575
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 9 | 55 | 12 | 3 | 2 | 55 |
-| last60d | 2026-10-11 | 18 | 107 | 22 | 6 | 3 | 109 |
-| 90d | 2026-09-11 | 66 | 179 | 25 | 8 | 5 | 187 |
-| last180d | 2026-06-13 | 100 | 499 | 29 | 13 | 8 | 575 |
-| 360d | 2025-12-15 | 100 | 716 | 29 | 19 | 10 | 879 |
-| last720d | 2024-12-20 | 100 | 750 | 29 | 50 | 12 | 1572 |
+| 30d | 2026-11-11 | 8 | 55 | 14 | 3 | 2 | 56 |
+| last60d | 2026-10-12 | 18 | 108 | 24 | 6 | 3 | 110 |
+| 90d | 2026-09-12 | 63 | 180 | 27 | 8 | 5 | 188 |
+| last180d | 2026-06-14 | 100 | 500 | 31 | 13 | 8 | 576 |
+| 360d | 2025-12-16 | 100 | 717 | 31 | 19 | 10 | 880 |
+| last720d | 2024-12-21 | 100 | 751 | 31 | 50 | 12 | 1574 |
 
 ## Release assets
 
@@ -90,4 +90,4 @@ Install metadata for circleci-cli lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T14:52:31Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T15:34:30Z._
