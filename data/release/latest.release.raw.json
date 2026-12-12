@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1022,
       "digest": "sha256:5131d95f8d8238fd43584251ad4cfe99d0a9d25eb65fcf2a9bd7715e34e49a25",
-      "download_count": 24056,
+      "download_count": 29137,
       "created_at": "2026-12-08T16:39:11Z",
       "updated_at": "2026-12-08T16:39:12Z",
       "browser_download_url": "https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.23.0/circleci-cli_1.23.0_checksums.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 16880119,
       "digest": "sha256:e35ba83af158967bf5e8108b7b7c5dcb9f5543355de80a67cadc7a6c7ad81f2c",
-      "download_count": 28,
+      "download_count": 32,
       "created_at": "2026-12-08T16:39:07Z",
       "updated_at": "2026-12-08T16:39:10Z",
       "browser_download_url": "https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.23.0/circleci-cli_1.23.0_darwin_amd64.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 15298858,
       "digest": "sha256:95e95be15af095b13e77479ca03f75189ae1172bcd697518706c90c9c0072910",
-      "download_count": 782,
+      "download_count": 985,
       "created_at": "2026-12-08T16:39:07Z",
       "updated_at": "2026-12-08T16:39:08Z",
       "browser_download_url": "https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.23.0/circleci-cli_1.23.0_darwin_arm64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 16173258,
       "digest": "sha256:263a30dec51382018aec019ea0a67a0cb5b6bc263a4a9589a4422461ccdd6e99",
-      "download_count": 25477,
+      "download_count": 30995,
       "created_at": "2026-12-08T16:39:07Z",
       "updated_at": "2026-12-08T16:39:09Z",
       "browser_download_url": "https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.23.0/circleci-cli_1.23.0_linux_amd64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 14608212,
       "digest": "sha256:bf4cd727aab36dc0c244c4f7327a9d0f965290f19102596d78a9019cead6c1d5",
-      "download_count": 358,
+      "download_count": 429,
       "created_at": "2026-12-08T16:39:07Z",
       "updated_at": "2026-12-08T16:39:08Z",
       "browser_download_url": "https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.23.0/circleci-cli_1.23.0_linux_arm64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 16510857,
       "digest": "sha256:7f9cb044ec43b12baf399e0248b4a5c502d83c10ad7ca7fde2cff6715007ad3f",
-      "download_count": 210,
+      "download_count": 252,
       "created_at": "2026-12-08T16:39:09Z",
       "updated_at": "2026-12-08T16:39:10Z",
       "browser_download_url": "https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.23.0/circleci-cli_1.23.0_windows_amd64.zip"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 14724658,
       "digest": "sha256:cfde3e5a629bb533fdcea61612c5a6df257e0677f2af283029d1b1eb4179a7e5",
-      "download_count": 45,
+      "download_count": 54,
       "created_at": "2026-12-08T16:39:09Z",
       "updated_at": "2026-12-08T16:39:10Z",
       "browser_download_url": "https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.23.0/circleci-cli_1.23.0_windows_arm64.zip"
