@@ -14,11 +14,11 @@ x install circleci-cli
 
 ## Code insight
 
-Total: **107,642** lines of code across **666** files in the top 5 languages.
+Total: **107,880** lines of code across **667** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 104,694 | 25,544 | 17,009 | 572 |
+| Go | 104,932 | 25,606 | 17,045 | 573 |
 | Css | 1,008 | 162 | 197 | 1 |
 | Yaml | 685 | 253 | 56 | 19 |
 | Html | 572 | 0 | 31 | 14 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.23.0` (2026-12-08)
-- **Last commit**: 2026-12-14
+- **Last commit**: 2026-12-17
 - **Assets in release**: 11
 
 ## Popularity
 
-- **Stars**: 463 · **Forks**: 266 · **Open issues**: 372 · **Contributors**: 58
+- **Stars**: 461 · **Forks**: 265 · **Open issues**: 372 · **Contributors**: 58
 
 ## Totals (cumulative)
 
-- **Releases**: 942 · **Merged PRs**: 1372 · **Open PRs**: 31 · **Closed issues**: 352 · **Open issues**: 20 · **Commits**: 1585
+- **Releases**: 942 · **Merged PRs**: 1373 · **Open PRs**: 30 · **Closed issues**: 352 · **Open issues**: 20 · **Commits**: 1587
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 8 | 55 | 9 | 3 | 2 | 35 |
-| last60d | 2026-10-16 | 17 | 99 | 20 | 6 | 3 | 95 |
-| 90d | 2026-09-16 | 52 | 167 | 26 | 7 | 5 | 166 |
-| last180d | 2026-06-18 | 100 | 464 | 31 | 12 | 8 | 534 |
-| 360d | 2025-12-20 | 100 | 722 | 31 | 19 | 10 | 885 |
-| last720d | 2024-12-25 | 100 | 756 | 31 | 50 | 12 | 1584 |
+| 30d | 2026-11-17 | 8 | 46 | 9 | 2 | 1 | 36 |
+| last60d | 2026-10-18 | 16 | 100 | 20 | 6 | 3 | 96 |
+| 90d | 2026-09-18 | 47 | 163 | 26 | 7 | 5 | 167 |
+| last180d | 2026-06-20 | 100 | 461 | 30 | 12 | 8 | 535 |
+| 360d | 2025-12-22 | 100 | 723 | 30 | 19 | 10 | 886 |
+| last720d | 2024-12-27 | 100 | 757 | 30 | 50 | 12 | 1586 |
 
 ## Release assets
 
@@ -90,4 +90,4 @@ Install metadata for circleci-cli lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T21:05:26Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T20:32:27Z._
