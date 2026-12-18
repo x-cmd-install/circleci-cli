@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 461 · **Forks**: 265 · **Open issues**: 372 · **Contributors**: 58
+- **Stars**: 462 · **Forks**: 265 · **Open issues**: 372 · **Contributors**: 58
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 8 | 46 | 9 | 2 | 1 | 36 |
-| last60d | 2026-10-18 | 16 | 100 | 20 | 6 | 3 | 96 |
-| 90d | 2026-09-18 | 47 | 163 | 26 | 7 | 5 | 167 |
-| last180d | 2026-06-20 | 100 | 461 | 30 | 12 | 8 | 535 |
-| 360d | 2025-12-22 | 100 | 723 | 30 | 19 | 10 | 886 |
-| last720d | 2024-12-27 | 100 | 757 | 30 | 50 | 12 | 1586 |
+| 30d | 2026-11-18 | 8 | 39 | 9 | 1 | 0 | 36 |
+| last60d | 2026-10-19 | 16 | 99 | 19 | 6 | 3 | 96 |
+| 90d | 2026-09-19 | 45 | 163 | 26 | 7 | 5 | 167 |
+| last180d | 2026-06-21 | 100 | 461 | 30 | 12 | 8 | 535 |
+| 360d | 2025-12-23 | 100 | 723 | 30 | 19 | 10 | 886 |
+| last720d | 2024-12-28 | 100 | 757 | 30 | 50 | 12 | 1586 |
 
 ## Release assets
 
@@ -90,4 +90,4 @@ Install metadata for circleci-cli lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T20:32:27Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:45:36Z._
