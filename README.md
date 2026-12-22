@@ -30,9 +30,9 @@ Overall score: **6.3 / 10**
 
 Lowest-scoring checks:
 
-- **Dangerous-Workflow** (-1/10) — no workflows found
 - **Packaging** (-1/10) — packaging workflow not detected
 - **Token-Permissions** (-1/10) — No tokens found
+- **Dangerous-Workflow** (-1/10) — no workflows found
 
 ## Source
 
@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 463 · **Forks**: 267 · **Open issues**: 372 · **Contributors**: 58
+- **Stars**: 462 · **Forks**: 265 · **Open issues**: 372 · **Contributors**: 58
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 5 | 28 | 12 | 1 | 0 | 29 |
-| last60d | 2026-10-22 | 12 | 89 | 21 | 6 | 2 | 87 |
-| 90d | 2026-09-22 | 41 | 161 | 31 | 7 | 5 | 151 |
-| last180d | 2026-06-24 | 100 | 440 | 35 | 12 | 8 | 483 |
-| 360d | 2025-12-26 | 100 | 723 | 35 | 19 | 10 | 886 |
-| last720d | 2024-12-31 | 100 | 757 | 35 | 50 | 12 | 1586 |
+| 30d | 2026-11-22 | 5 | 28 | 12 | 1 | 0 | 29 |
+| last60d | 2026-10-23 | 12 | 88 | 21 | 6 | 2 | 87 |
+| 90d | 2026-09-23 | 40 | 149 | 30 | 7 | 5 | 151 |
+| last180d | 2026-06-25 | 100 | 434 | 35 | 12 | 8 | 483 |
+| 360d | 2025-12-27 | 100 | 722 | 35 | 19 | 10 | 886 |
+| last720d | 2025-01-01 | 100 | 757 | 35 | 50 | 12 | 1586 |
 
 ## Release assets
 
@@ -90,4 +90,4 @@ Install metadata for circleci-cli lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:03:46Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:29:18Z._

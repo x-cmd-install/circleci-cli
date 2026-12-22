@@ -30,9 +30,9 @@ x install circleci-cli
 
 评分最低的几项:
 
-- **Dangerous-Workflow** (-1/10) — no workflows found
 - **Packaging** (-1/10) — packaging workflow not detected
 - **Token-Permissions** (-1/10) — No tokens found
+- **Dangerous-Workflow** (-1/10) — no workflows found
 
 ## 源代码
 
@@ -48,7 +48,7 @@ x install circleci-cli
 
 ## 流行度
 
-- **Star**: 463 · **Fork**: 267 · **开放 issue**: 372 · **贡献者**: 58
+- **Star**: 462 · **Fork**: 265 · **开放 issue**: 372 · **贡献者**: 58
 
 ## 累计统计
 
@@ -58,12 +58,12 @@ x install circleci-cli
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 5 | 28 | 12 | 1 | 0 | 29 |
-| last60d | 2026-10-22 | 12 | 89 | 21 | 6 | 2 | 87 |
-| 90d | 2026-09-22 | 41 | 161 | 31 | 7 | 5 | 151 |
-| last180d | 2026-06-24 | 100 | 440 | 35 | 12 | 8 | 483 |
-| 360d | 2025-12-26 | 100 | 723 | 35 | 19 | 10 | 886 |
-| last720d | 2024-12-31 | 100 | 757 | 35 | 50 | 12 | 1586 |
+| 30d | 2026-11-22 | 5 | 28 | 12 | 1 | 0 | 29 |
+| last60d | 2026-10-23 | 12 | 88 | 21 | 6 | 2 | 87 |
+| 90d | 2026-09-23 | 40 | 149 | 30 | 7 | 5 | 151 |
+| last180d | 2026-06-25 | 100 | 434 | 35 | 12 | 8 | 483 |
+| 360d | 2025-12-27 | 100 | 722 | 35 | 19 | 10 | 886 |
+| last720d | 2025-01-01 | 100 | 757 | 35 | 50 | 12 | 1586 |
 
 ## Release 资产
 
@@ -90,4 +90,4 @@ circleci-cli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/inst
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261221.yml` · 2026-12-21T06:03:47Z._
+_数据快照: `data/card/261222.yml` · 2026-12-22T07:29:19Z._
