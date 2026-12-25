@@ -1,3 +1,14 @@
+- repo: nix_stable_25_05
+  srcname: circleci-cli
+  visiblename: circleci-cli
+  version: 0.1.31632
+  origversion: null
+  status: outdated
+  summary: Command to enable you to reproduce the CircleCI environment locally and run jobs as if they were running on the hosted CirleCI application.
+  maintainers:
+    - nix@hilhorst.be
+  licenses:
+    - MIT
 - repo: aur
   srcname: circleci-cli-bin
   binname: circleci-cli-bin
@@ -13,9 +24,9 @@
 - repo: chocolatey
   binname: circleci-cli
   visiblename: CircleCI CLI
-  version: 1.22.0
+  version: 1.23.0
   origversion: null
-  status: outdated
+  status: newest
   summary: CircleCI command line tool
 - repo: homebrew
   srcname: circleci
@@ -46,17 +57,6 @@
   srcname: circleci-cli
   visiblename: circleci-cli
   version: 0.1.30995
-  origversion: null
-  status: outdated
-  summary: Command to enable you to reproduce the CircleCI environment locally and run jobs as if they were running on the hosted CirleCI application.
-  maintainers:
-    - nix@hilhorst.be
-  licenses:
-    - MIT
-- repo: nix_stable_25_05
-  srcname: circleci-cli
-  visiblename: circleci-cli
-  version: 0.1.31632
   origversion: null
   status: outdated
   summary: Command to enable you to reproduce the CircleCI environment locally and run jobs as if they were running on the hosted CirleCI application.
@@ -100,9 +100,9 @@
 - repo: nix_unstable
   srcname: circleci-cli
   visiblename: circleci-cli
-  version: 1.20.0
+  version: 1.23.0
   origversion: null
-  status: outdated
+  status: newest
   summary: Command to enable you to reproduce the CircleCI environment locally and run jobs as if they were running on the hosted CircleCI application.
   maintainers:
     - stig@circleci.com
@@ -115,6 +115,18 @@
   version: 1.23.0
   origversion: null
   status: newest
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: circleci-cli-bin
+  binname: circleci-cli-bin
+  visiblename: circleci-cli-bin
+  version: 1.23.0
+  origversion: 1.23.0-1
+  status: newest
+  summary: CircleCI's new command-line application.
+  maintainers:
+    - igemnace@aur
   licenses:
     - MIT
 - repo: void_x86_64
