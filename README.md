@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 5 | 22 | 10 | 1 | 0 | 0 |
-| last60d | 2026-10-27 | 12 | 83 | 21 | 5 | 2 | 0 |
-| 90d | 2026-09-27 | 34 | 148 | 30 | 7 | 5 | 0 |
-| last180d | 2026-06-29 | 100 | 419 | 35 | 12 | 8 | 0 |
-| 360d | 2025-12-31 | 100 | 722 | 35 | 19 | 10 | 0 |
-| last720d | 2025-01-05 | 100 | 757 | 35 | 50 | 12 | 1586 |
+| 30d | 2026-11-27 | 3 | 20 | 10 | 1 | 0 | 29 |
+| last60d | 2026-10-28 | 12 | 81 | 21 | 5 | 2 | 87 |
+| 90d | 2026-09-28 | 34 | 146 | 30 | 7 | 5 | 151 |
+| last180d | 2026-06-30 | 100 | 410 | 35 | 12 | 8 | 483 |
+| 360d | 2026-01-01 | 100 | 722 | 35 | 19 | 10 | 886 |
+| last720d | 2025-01-06 | 100 | 757 | 35 | 50 | 12 | 1586 |
 
 ## Release assets
 
@@ -90,4 +90,4 @@ Install metadata for circleci-cli lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T06:23:30Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:14:06Z._
