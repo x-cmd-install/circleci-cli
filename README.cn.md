@@ -58,12 +58,12 @@ x install circleci-cli
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 3 | 20 | 10 | 1 | 0 | 29 |
-| last60d | 2026-10-28 | 12 | 81 | 21 | 5 | 2 | 87 |
-| 90d | 2026-09-28 | 34 | 146 | 30 | 7 | 5 | 151 |
-| last180d | 2026-06-30 | 100 | 410 | 35 | 12 | 8 | 483 |
-| 360d | 2026-01-01 | 100 | 722 | 35 | 19 | 10 | 886 |
-| last720d | 2025-01-06 | 100 | 757 | 35 | 50 | 12 | 1586 |
+| 30d | 2026-11-28 | 3 | 20 | 10 | 1 | 0 | 14 |
+| last60d | 2026-10-29 | 11 | 79 | 21 | 5 | 2 | 76 |
+| 90d | 2026-09-29 | 32 | 146 | 30 | 7 | 5 | 141 |
+| last180d | 2026-07-01 | 100 | 403 | 35 | 12 | 8 | 429 |
+| 360d | 2026-01-02 | 100 | 722 | 35 | 19 | 10 | 886 |
+| last720d | 2025-01-07 | 100 | 757 | 35 | 50 | 12 | 1586 |
 
 ## Release 资产
 
@@ -81,6 +81,16 @@ x install circleci-cli
 | [circleci_1.23.0_linux_arm64.deb](https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.23.0/circleci_1.23.0_linux_arm64.deb) | 13.9 MiB | `native/linux/arm64` |
 | [circleci_1.23.0_linux_arm64.rpm](https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.23.0/circleci_1.23.0_linux_arm64.rpm) | 13.9 MiB | `native/linux/arm64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/circleci-cli) 上共有 **14** 个发行版报告此项目。**6** 个 ✅ 已是最新上游版本，**7** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `1.23.0` | ✅ latest |
+| Nix unstable | `1.23.0` | ✅ latest |
+| Void | `1.0.47876` | ⚠️ outdated |
+
 ## 改进这些数据
 
 circleci-cli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `circleci-cli` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -90,4 +100,4 @@ circleci-cli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/inst
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261227.yml` · 2026-12-27T06:14:07Z._
+_数据快照: `data/card/261228.yml` · 2026-12-28T07:08:52Z._
