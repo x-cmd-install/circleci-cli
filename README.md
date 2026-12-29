@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 462 · **Forks**: 266 · **Open issues**: 372 · **Contributors**: 58
+- **Stars**: 462 · **Forks**: 266 · **Open issues**: 374 · **Contributors**: 58
 
 ## Totals (cumulative)
 
-- **Releases**: 942 · **Merged PRs**: 1373 · **Open PRs**: 35 · **Closed issues**: 352 · **Open issues**: 20 · **Commits**: 1587
+- **Releases**: 942 · **Merged PRs**: 1373 · **Open PRs**: 35 · **Closed issues**: 352 · **Open issues**: 22 · **Commits**: 1587
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 3 | 20 | 10 | 1 | 0 | 14 |
-| last60d | 2026-10-29 | 11 | 79 | 21 | 5 | 2 | 76 |
-| 90d | 2026-09-29 | 32 | 146 | 30 | 7 | 5 | 141 |
-| last180d | 2026-07-01 | 100 | 403 | 35 | 12 | 8 | 429 |
-| 360d | 2026-01-02 | 100 | 722 | 35 | 19 | 10 | 886 |
-| last720d | 2025-01-07 | 100 | 757 | 35 | 50 | 12 | 1586 |
+| 30d | 2026-11-29 | 3 | 20 | 10 | 1 | 2 | 14 |
+| last60d | 2026-10-30 | 11 | 75 | 21 | 5 | 4 | 76 |
+| 90d | 2026-09-30 | 32 | 144 | 30 | 7 | 7 | 141 |
+| last180d | 2026-07-02 | 100 | 394 | 35 | 12 | 10 | 429 |
+| 360d | 2026-01-03 | 100 | 722 | 35 | 19 | 12 | 886 |
+| last720d | 2025-01-08 | 100 | 757 | 35 | 50 | 14 | 1586 |
 
 ## Release assets
 
@@ -81,16 +81,6 @@ Lowest-scoring checks:
 | [circleci_1.23.0_linux_arm64.deb](https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.23.0/circleci_1.23.0_linux_arm64.deb) | 13.9 MiB | `native/linux/arm64` |
 | [circleci_1.23.0_linux_arm64.rpm](https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.23.0/circleci_1.23.0_linux_arm64.rpm) | 13.9 MiB | `native/linux/arm64` |
 
-## Distribution status
-
-Reported by **14** distros on [repology.org](https://repology.org/project/circleci-cli). **6** are ✅ on the latest upstream release, **7** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `1.23.0` | ✅ latest |
-| Nix unstable | `1.23.0` | ✅ latest |
-| Void | `1.0.47876` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for circleci-cli lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `circleci-cli` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -100,4 +90,4 @@ Install metadata for circleci-cli lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:08:52Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:35:12Z._
